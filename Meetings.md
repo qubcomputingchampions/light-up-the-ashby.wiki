@@ -1,5 +1,3 @@
-# Meetings
-
 ## Initial discussion
 #### 2019-10-01 14:00 BST
 - Is the Ashby a suitable building for lighting up?
