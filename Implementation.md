@@ -1,0 +1,1 @@
+Each window will need a light installed and the blinds shut; every light will need connected to one of the four bridges; the network will need configured to allow communication with and between the Philips hardware; a computer will need to be able to communicate with all four bridges, and also with the control point to create live updates.
