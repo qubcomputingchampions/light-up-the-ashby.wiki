@@ -5,7 +5,7 @@
 - [Marketing and Advertisement](https://github.com/qubcomputingchampions/light-up-the-ashby/wiki/Marketing-and-Advertisement)
 - [Resources](https://github.com/qubcomputingchampions/light-up-the-ashby/wiki/Resources)
 - [Implementation](https://github.com/qubcomputingchampions/light-up-the-ashby/wiki/Implementation)
-- [Meetings](https://github.comqubcomputingchampions/light-up-the-ashby/wiki/Meetings)
+- [Meetings](https://github.com/qubcomputingchampions/light-up-the-ashby/wiki/Meetings)
 
 ## Estimated hours needed
 |Work Element   |Hours|
