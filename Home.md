@@ -12,3 +12,4 @@
 |Marketing      |20   |
 |Resources      |15   |
 |Implementation |20   |
+|**Total**      |125  |
