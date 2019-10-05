@@ -1,6 +1,7 @@
 # Minutes
 
-## Meeting 1 (2019-10-01 14:00 BST)
+## Meeting 1
+#### 2019-10-01 14:00 BST
 - Is the Ashby a suitable building for lighting up?
     - What side of the Ashby is most suitable?
     - How much of Belfast can see the Ashby?
