@@ -1,0 +1,23 @@
+## Window Arrangement
+The Ashby has 19 windows across, 10 windows down. Since the bottom row of the windows is not overly visible, we can work with the 19 by 9 array. Treating each window as a "pixel", this gives us a 171-pixel display. 
+
+```
+☝️ Note that the "pixels" here are not square. 
+   In fact, going with the 19 x 9 grid, the result is a fairly square display as a whole.
+```
+
+## Viewing Angles
+After some physical and virtual exploration of the Ashby site and surrounding area, the east-facing side of the building seems most viewable. There are a number of potential vantage points, depending on the viewer's needs. 
+- The team controlling the light display will need to be fairly close, with the roof of the QUB Polymer Processing Research Centre being potentially viable on the west side or Stranmillis Road from the east, especially since it should be within both Bluetooth and WiFi range of the windows, if necessary.
+- From street level, onlookers and traffic would be able to see roughly the top 7-10 rows, depending on traffic.
+For the west side, there isn't as much scope for street-level viewing. However
+- Any attendees may be able to see the building from the car park in front of the Ashby.
+- The DKB also has a limited view of the Ashby, in any of the upper, east-facing floors above the DKB courtyard.
+- There may even be limited visibility as far away as certain high points of the MBC and the Centre for Experimental Medicine.
+
+### More
+![Drone shot of the Ashby (west)](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/57df567c-8bfc-4725-a614-8428289860b7/Media726186en.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAT73L2G45IGX2PPUJ%2F20191005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20191005T142047Z&X-Amz-Expires=86400&X-Amz-Security-Token=AgoJb3JpZ2luX2VjEFwaCXVzLXdlc3QtMiJGMEQCIDlVIzhkJ2m45DektCaj9lOAcrlW9nLWKtm22EbvustwAiAYqdXXAXHNSBeykiKi41n7Iw9U565vAevjgxaWtR2UkiraAwhFEAAaDDI3NDU2NzE0OTM3MCIMDkpFK%2Bm6ufH9HsaVKrcDWY1S%2BrdRV214xAuUVfVxJT%2BXmOpZYOd9BtapSYkzXKuzNyM4RdnPHbwqJr0Rik%2FOmaZDpyvXXPGVbAvbYicCw2uxpuOXLkYzm%2B27Tmz7xf37X4nmLYO4BEjp%2FT4ltG1BbpQK0lBkRBAAvoMkMVVGOzP65ADa%2Fqf7ORmUEg4kZ2wHuaPp5jC6FRAZZDaA70Zwc7sIgAMpxR6JcMm3IAf%2FBebfZ1kB%2BUdk3lZX0GWlzUrgkiutS9F%2BTHoTmZk4oGWJR01lODztwUNv5tCd5S6l%2FS3g0lcl%2FkZkAYd0XnbKrOYa%2FRiPa8HPLCFPwMQFSYY075wqUVO8%2FknLb3M4c9sjsz0mD1WKBDhpK1gDz65enMRYe1xIzuX3Qw4Q8ayIzQK0m%2FZivj%2Fo%2FZ8Doy%2F9BXShQ4DoYk%2BesyH4USBWlI8XQ7fupfES2RbSw3JzgRrBgeaOVxxP6UUy3HjVZr7wjb2VZsNH25NLo26I5pwdvuinEADQ7nCfHq0qtbtIAS4ppzlHbIx2lZB1wpJz2CJxsR9Orx%2By%2Bw1USWflVMan20BhK3IwQfGKK5ePgmGW0xMa7ptT5mKIzQe%2BxzDojOLsBTq1Ac4E%2FlQeYhaqsh%2BuzEINpRsOeXauWqa%2FzjNDgnD4ZEO0fsUi%2FvNDgt4ANqkScqB1R89CEhAw39Vp%2FQuXv8rCO63smk%2Fqv5jvJXG3ohgyOLg9ACADqoOwDvunostOmHJJG7YQImXE7wWLo3u6a%2Bz%2BjF5HpPRxL%2BRGgyT5Rqx64GR%2FSZd8WgI40sLMfCUgzYIM0bZwGFJ5TdpqF0OyjdxzfxYfvGBNO21dQ87%2FQJe089RIWuTsuv4%3D&X-Amz-Signature=ff25bc6c9b21b527e7e24750bd5aeb7a4cfacb47d71b2f8603a732872a2dcdac&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Media726186en.jpg%22)
+
+![Stranmillis street view (east) of the Ashby](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/38b0e3ce-523c-43a8-94f8-91adc053a4c8/images-2.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAT73L2G45NPK3OUOI%2F20191005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20191005T142124Z&X-Amz-Expires=86400&X-Amz-Security-Token=AgoJb3JpZ2luX2VjEFoaCXVzLXdlc3QtMiJHMEUCIQDq%2FMlko9LCcJCIJmpXRBnZlbYvXXoygiLJUD9u%2FTQAngIgdOcElSFIlTAQugXTV3zCWUfTEXvXt%2BLaeejvHtfHytsq2gMIQxAAGgwyNzQ1NjcxNDkzNzAiDHxv2x7KmY9hpfd%2BYSq3A2DYeUoL5fjg4e7SwEfwMXdHRgBBgjfFOthhm%2BDXvC5o5BIg0nxE76dzXVfesSKkjPtwHzcPfbg7y0DSKaK4vwJPFNAcN87PCPcMTt%2FrJbz2ImNwaJnQhkUU9qynBV2f6Av%2FNVnUkIWwDy20EW0KSWG3hk4e4pSSuIfBS9bLRtkAmsX%2B%2Bs9%2F7BZxQSpT%2F2TMQVJo3ZSBTRAzler151TpxFlSoDbzMQ%2BMkeWDlY5ol0Qa5%2BrXisB9iZZ5nvBMecAm9rAwbmFfNhvScbktaEvMZyEerOz%2BOdkPqHAImm%2Fbp7oyhry5LCj%2B%2FLmBJ2K29jLBpXSoafbv9SCyHiQyuGNsI%2FhNwan7IcJ0s0z4U1suKI9M4iYAPsioe6XdJSSeiZno1IcmmRbHbonDy8zPjQ7i5KX%2FpluaDDUQLbSTQBrUsU3jciNhDw5AfK2VvcYZSksnzAxFj1oqv24HYUt1%2FaF1mqvqwXj89KhNosMrLh1%2FUSoDKOrFxqFrdQasZmf%2Fnf6PIdwBnIIny%2BMTWsC2P3YcbI69vx2M6RS69TzgN702opQO%2BAy2%2BbFK5iuawTUCugHk9MzFolDU7%2B8w89Ph7AU6tAG5Xvs1YtlUc%2FdiLZqER0OGtcH%2BcmpeWpkAvTyQyIVLtwrPmejGDuZnk8mF%2B26FYCKiBCevMBBNhIC9IJ8LMEwSBewyVOcMZfCGfUHs4Ls0HGu3pJx8xWPtmkxn0YaJP5sYr4jzbi7qLXIfJrcEpfm%2F7kFxro94%2Fa9cZgpYgYmO%2FfECFpHXGzUxATlRLDoFAu%2FEhrzRYsbjKp%2F8HV5G2j39EukIdQGvR%2FqNtUa82ah0dsoO7Ks%3D&X-Amz-Signature=a524415bc6226a16e87dddaafceebce0207073a6bcb99b64eddf5a899181f1ea&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22images-2.jpeg%22)
+
+[Google Map of the Ashby](https://goo.gl/maps/31DnF7HTng5RpSRNA)
