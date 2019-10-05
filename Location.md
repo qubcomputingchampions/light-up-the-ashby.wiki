@@ -22,4 +22,4 @@ For the west side, there isn't as much scope for street-level viewing. However
 
 [Google Map of the Ashby ↗️](https://goo.gl/maps/31DnF7HTng5RpSRNA)
 
-[Information about the Ashby](https://www.qub.ac.uk/about/History-and-heritage/Historic-Buildings/)
+[Information about the Ashby ↗️](https://www.qub.ac.uk/about/History-and-heritage/Historic-Buildings/)
